@@ -14,7 +14,7 @@
 | ✅ | Спадкування: батьківські та дочірні класи, `super()`, перевизначення методів, множинне спадкування + домашні завдання (`Employee`/`Manager`, `Shape`, `Vehicle`) | [`02_inheritance/`](02_inheritance) |
 | ✅ | Інкапсуляція: публічні, захищені та приватні атрибути й методи, name mangling + домашні завдання (`BankAccount`, `Student`, `Product`, `Vehicle`) | [`03_encapsulation/`](03_encapsulation) |
 | ✅ | Поліморфізм: перевизначення методів, поліморфні функції, магічні методи (`__add__`, `__str__`) + домашні завдання (`Animal`, `Transport`, `Rectangle`/`Circle`, `Vector2D`/`Vector3D`) | [`04_polymorphism/`](04_polymorphism) |
-|  ✅ | Абстракція | [`05_abstraction/`](05_abstraction) |
+| ✅ | Абстракція: абстрактні класи (`ABC`, `@abstractmethod`), інтерфейси, порівняння абстрактних класів та інтерфейсів + домашні завдання (`PaymentMethod`, `Order`, `StorageInterface`, `Transport`, `Printable`) | [`05_abstraction/`](05_abstraction) |
 | ⬜ | Рекурсія | |
 | ⬜ | Структури даних | |
 | ⬜ | Стандартні модулі та створення власних | |

@@ -14,7 +14,7 @@ data structures, modules, working with files and code style conventions.
 | ✅ | Inheritance: parent and child classes, `super()`, method overriding, multiple inheritance + homework (`Employee`/`Manager`, `Shape`, `Vehicle`) | [`02_inheritance/`](02_inheritance) |
 | ✅ | Encapsulation: public, protected and private attributes and methods, name mangling + homework (`BankAccount`, `Student`, `Product`, `Vehicle`) | [`03_encapsulation/`](03_encapsulation) |
 | ✅ | Polymorphism: method overriding, polymorphic functions, magic methods (`__add__`, `__str__`) + homework (`Animal`, `Transport`, `Rectangle`/`Circle`, `Vector2D`/`Vector3D`) | [`04_polymorphism/`](04_polymorphism) |
-| ⬜ | Abstraction | |
+| ✅ | Abstraction: abstract classes (`ABC`, `@abstractmethod`), interfaces, abstract classes vs. interfaces + homework (`PaymentMethod`, `Order`, `StorageInterface`, `Transport`, `Printable`) | [`05_abstraction/`](05_abstraction) |
 | ⬜ | Recursion | |
 | ⬜ | Data structures | |
 | ⬜ | Standard modules and creating your own | |
